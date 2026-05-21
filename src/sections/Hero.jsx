@@ -22,7 +22,7 @@ export default function HeroSection() {
 
           <div className="buttons">
             <a 
-                href="/cv/Ayora_cv.pdf"
+                href="/cv/AYORA FERNANDO_intern.pdf"
                 download 
                 className="btn download"
           >
