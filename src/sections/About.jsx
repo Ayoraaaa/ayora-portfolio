@@ -10,6 +10,9 @@ import {
   SiMongodb,
   SiFirebase,
   SiPython,
+  SiTestinglibrary,
+  SiGo,
+  SiAppium,
   SiFlutter,
   SiHtml5,
   SiCss3,
@@ -20,7 +23,7 @@ import {
 } from "react-icons/si";
 
 // Java icon from Font Awesome Package
-import { FaJava } from "react-icons/fa";
+import { FaJava, FaProjectDiagram, FaVial } from "react-icons/fa";
 
 // Database icon from Lucide pack
 import { LuDatabase } from "react-icons/lu";
@@ -38,16 +41,21 @@ const tech = [
   { name: "MongoDB",    icon: <SiMongodb />,     color: "#47A248" },
   { name: "Firebase",   icon: <SiFirebase />,    color: "#FFCA28" },
   { name: "Python",     icon: <SiPython />,      color: "#3776AB" },
-  { name: "Java",       icon: <FaJava />,        color: "#f89820" },
   { name: "Flutter",    icon: <SiFlutter />,     color: "#54C5F8" },
   { name: "HTML",       icon: <SiHtml5 />,       color: "#E34F26" },
   { name: "CSS",        icon: <SiCss3 />,        color: "#1572B6" },
   { name: "SQL",        icon: <LuDatabase />,    color: "#00758F" },
-  { name: "VS Code",    icon: <VscVscode />,     color: "#007ACC" },
-  
-  { name: "Postman",    icon: <SiPostman />,     color: "#FF6C37" },
+  { name: "Java",       icon: <FaJava />,        color: "#f89820" },
+  { name: "Go (Learning)", icon: <SiGo />,       color: "#00ADD8" },
+  { name: "n8n Workflows", icon: <FaProjectDiagram />, color: "#EA4B71" },
   { name: "Git",        icon: <SiGit />,         color: "#F05032" },
+  { name: "VS Code",    icon: <VscVscode />,     color: "#007ACC" },
   { name: "GitHub",     icon: <SiGithub />,      color: "#c9d1d9" },
+  { name: "API Testing", icon: <FaVial />,        color: "#FF9C9C" },
+  { name: "REST Assured", icon: <SiTestinglibrary />, color: "#FECF8C" },
+  { name: "Gauge",      icon: <FaVial />,        color: "#E87474" },
+  { name: "Appium",     icon: <SiAppium />,      color: "#663399" },
+  { name: "Postman",    icon: <SiPostman />,     color: "#FF6C37" },
 ];
 
 export default function About() {
@@ -68,17 +76,16 @@ export default function About() {
           </h2>
 
           <p className="aboutPara">
-             I enjoy building structured, user-focused applications that combine clean design
-            with strong backend logic. Through academic and personal projects, I have developed
-            experience in full-stack development while strengthening my analytical thinking
-            and problem-solving skills.
+            I am an aspiring Software Engineer and Computer Science undergraduate who enjoys
+            building structured, user-focused applications. I am actively strengthening my
+            full-stack development, problem-solving, and software engineering skills through
+            practical projects.
           </p>
 
           <p className="aboutPara">
-            My long-term goal is to become a Data Scientist, and I am actively building
-            foundations in data analysis, statistics, machine learning, and algorithms to
-            support that path. I am committed to continuous learning and applying technical
-            knowledge to solve real-world problems.
+            Currently, I am an SDET Intern at PickMe Sri Lanka, where I gain industry experience
+            with web, mobile-app, and API automation, as well as workflow automation. I also build
+            full-stack projects with React, Node.js, Express, MongoDB, Firebase, and Flutter.
           </p>
         </div>
 

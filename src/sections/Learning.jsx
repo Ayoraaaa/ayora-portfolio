@@ -6,11 +6,27 @@ import {
   FaBrain,
   FaFeatherAlt,
   FaProjectDiagram,
+  FaVial,
 } from "react-icons/fa";
-import { SiPython } from "react-icons/si";
+import { SiGo, SiPython } from "react-icons/si";
 import { TbMath, TbChartDots } from "react-icons/tb";
 
 const courses = [
+  {
+    title: "Go Through Project Building",
+    desc: "Learning Go by building practical projects and strengthening backend development fundamentals.",
+    icon: <SiGo />,
+  },
+  {
+    title: "API Test Automation",
+    desc: "Designing maintainable automated REST API tests with Java, REST Assured, and Gauge.",
+    icon: <FaVial />,
+  },
+  {
+    title: "Software Quality Engineering",
+    desc: "Developing practical web, mobile-app, and API test design, validation, defect analysis, and regression testing skills.",
+    icon: <FaProjectDiagram />,
+  },
   {
     title: "Software Engineering Fundamentals",
     desc: "Strong understanding of core development principles and system lifecycle.",

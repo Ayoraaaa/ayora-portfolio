@@ -27,7 +27,7 @@ export default function Contact() {
           </h2>
 
           <p className="contactSubtitle">
-            Have a project in mind or just want to say hi?
+            Interested in software quality, test automation, or working together?
             <br />
             I'll get back to you as soon as possible.
           </p>

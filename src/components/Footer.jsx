@@ -9,13 +9,14 @@ export default function Footer() {
           {/* LEFT */}
           <div className="footerLeft">
             <h3>Ayora Fernando</h3>
-            <p>Computer Science Undergraduate</p>
+            <p>Aspiring Software Engineer · SDET Intern</p>
             <span>Sri Lanka | Open to Remote Opportunities</span>
           </div>
 
           {/* MIDDLE */}
           <div className="footerMiddle">
             <a href="#home">Home</a>
+            <a href="#experience">Experience</a>
             <a href="#projects">Projects</a>
             <a href="#contact">Contact</a>
           </div>

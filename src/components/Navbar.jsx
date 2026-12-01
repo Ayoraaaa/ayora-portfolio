@@ -11,6 +11,7 @@ export default function Navbar() {
         <nav className="navLinks">
           <a href="#home">Home</a>
           <a href="#about">About</a>
+          <a href="#experience">Experience</a>
           <a href="#learning">Learning</a>
           <a href="#projects">Projects</a>
           <a href="#education">Education</a>

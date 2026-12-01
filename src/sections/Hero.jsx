@@ -14,8 +14,8 @@ export default function HeroSection() {
           </h1>
 
           <h2 className="role">
-            UNDERGRADUATE <br /> 
-            <span>COMPUTER SCIENCE STUDENT</span>
+            COMPUTER SCIENCE UNDERGRADUATE <br />
+            <span>SDET INTERN AT PICKME</span>
           </h2>
 
           

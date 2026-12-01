@@ -10,6 +10,7 @@ import Contact from './sections/Contact.jsx';
 import Footer from './components/Footer.jsx';
 import Achievements from './sections/Achievements.jsx';
 import Projects from './sections/Projects.jsx';
+import Experience from './sections/Experience.jsx';
 
 export default function App() {
   const [loading, setLoading] = useState(true);
@@ -24,6 +25,7 @@ export default function App() {
             <Navbar />
             <Hero />
             <About />
+            <Experience />
             <Learning />
             <Projects />
             <Education />

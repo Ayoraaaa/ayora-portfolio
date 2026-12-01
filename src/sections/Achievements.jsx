@@ -7,9 +7,9 @@ export default function Achievements() {
 
     {
       title: "Machine Learning Certification",
-      issuer: "Informartics Institute of Technology",
+      issuer: "Informatics Institute of Technology",
       date: "Jan 2026",
-      skills: ["Supervised Learning", "Modal Evalution", "Data Preprocessing"],
+      skills: ["Supervised Learning", "Model Evaluation", "Data Preprocessing"],
       link: "https://www.linkedin.com/in/ayora-fernando-73b40134b/overlay/Certifications/1944865101/treasury/?profileId=ACoAAFdyat8BL0mXBVovF-qob4JgHqZ6qOjwCDI"
     },
     {
